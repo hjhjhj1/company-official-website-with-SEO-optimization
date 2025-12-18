@@ -1,14 +1,75 @@
-# company-official-website-with-SEO-optimization
-构建“带 SEO 优化的公司官网”
-技术
-Nuxt 3.9（SSR 模式）
-只用 Nuxt 自带功能，不引入额外 HTTP 库
-样式 Tailwind CSS
-功能
-首页（/）：
-使用 app.head 配置全局 SEO（title、description、keywords）
-关于我们（/about）：
-动态博客（/blog）：
-用 pages/blog/[id].vue 实现动态路由，内容写死在 server/api/blog/[id].ts
-404 页面：自定义 pages/404.vue，返回 404 状态码
-部署：支持 npm run generate 生成静态站
+# Nuxt Minimal Starter
+
+Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+
+## Setup
+
+Make sure to install dependencies:
+
+```bash
+# npm
+npm install
+
+# pnpm
+pnpm install
+
+# yarn
+yarn install
+
+# bun
+bun install
+```
+
+## Development Server
+
+Start the development server on `http://localhost:3000`:
+
+```bash
+# npm
+npm run dev
+
+# pnpm
+pnpm dev
+
+# yarn
+yarn dev
+
+# bun
+bun run dev
+```
+
+## Production
+
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm build
+
+# yarn
+yarn build
+
+# bun
+bun run build
+```
+
+Locally preview production build:
+
+```bash
+# npm
+npm run preview
+
+# pnpm
+pnpm preview
+
+# yarn
+yarn preview
+
+# bun
+bun run preview
+```
+
+Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
