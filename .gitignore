@@ -11,7 +11,9 @@
 # next.js
 /.next/
 /out/
-
+.nuxt/
+.output/
+dist
 # production
 /build
 
